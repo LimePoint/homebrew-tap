@@ -1,5 +1,5 @@
 {
-  "version": "5.8.0",
+  "version": "5.8.1",
   "description": "OpsChain - LimePoint's governed operations platform (CLI, server and runner in one binary)",
   "homepage": "https://opschain.io/",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/LimePoint/opschain-releases/releases/download/v5.8.0/opschain-v5.8.0-windows-amd64.zip",
-      "hash": "b18a6597f8898d8bae29b13ff754bcef996e85061497147f4679361a38a59dd4"
+      "url": "https://github.com/LimePoint/opschain-releases/releases/download/v5.8.1/opschain-v5.8.1-windows-amd64.zip",
+      "hash": "9e3a71a9a366a252ee1831ba11184046e857c38d8eba4ec25b85ba385c33b00d"
     },
     "arm64": {
-      "url": "https://github.com/LimePoint/opschain-releases/releases/download/v5.8.0/opschain-v5.8.0-windows-arm64.zip",
-      "hash": "83baf195114c9302ff21d3f21d6d32df720ead21150c03a454e2c5213e22e254"
+      "url": "https://github.com/LimePoint/opschain-releases/releases/download/v5.8.1/opschain-v5.8.1-windows-arm64.zip",
+      "hash": "5a3a73153b8000f74aac5ec39f21bdfb79d146b28f905f2353a0ab716a2aa321"
     }
   },
   "bin": "opschain.exe",
